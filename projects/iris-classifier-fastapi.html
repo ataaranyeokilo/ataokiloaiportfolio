@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ata Okilo · AI Engineering Portfolio</title>
+  <meta name="description" content="AI Engineering portfolio showcasing end-to-end ML apps and component-driven frontends.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--bg:#0b0c10;--card:#0f1117;--muted:#94a3b8}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";}
+    .chip{font-size:.75rem;border:1px solid rgba(148,163,184,.25);padding:.25rem .5rem;border-radius:.5rem}
+    .shadow-soft{box-shadow:0 10px 25px rgba(0,0,0,.15)}
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+  <header class="max-w-6xl mx-auto px-5 py-6 flex items-center justify-between">
+    <a href="/index.html" class="font-extrabold text-xl">Ata Okilo</a>
+    <nav class="flex gap-6 text-sm">
+      <a class="hover:underline" href="#work">Work</a>
+      <a class="hover:underline" href="#skills">Skills</a>
+      <a class="hover:underline" href="#principles">Principles</a>
+      <a class="hover:underline" href="#contact">Contact</a>
+      <a class="px-3 py-1.5 rounded-full bg-slate-900 text-white" href="mailto:ataaranyeokilo@gmail.com">Hire me</a>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-5">
+    <a href="../index.html" class="text-sm text-blue-600 hover:underline">← Back</a>
+    <h1 class="mt-4 text-4xl font-extrabold">iris-classifier-fastapi</h1>
+    <p class="mt-3 text-slate-700">An end‑to‑end demo that trains a scikit‑learn classifier on the Iris dataset and exposes predictions via a FastAPI /predict endpoint. Includes a tiny UI so anyone can try the API without Postman.</p>
+
+    <div class="mt-5 flex flex-wrap gap-2"><span class="chip">FastAPI</span><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Pydantic</span><span class="chip">Uvicorn</span><span class="chip">HTML</span></div>
+    <div class="mt-6 flex flex-wrap gap-3"><a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/iris-classifier-fastapi">GitHub</a></div>
+
+    <section class="mt-10">
+      <h2 class="text-xl font-bold">Motivation</h2>
+      <p class="mt-2 text-slate-700">Ship a production‑style ML MVP: a trained model, a typed API, and a small web UI. Demonstrates clean contracts between frontend and backend and shows how to package ML for the web.</p>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="text-xl font-bold">Use cases</h2>
+      <ul class="list-disc pl-6 space-y-2 text-slate-700"><li>Template for deploying small tabular models with a REST API</li><li>Teaching demo for model → API → UI flow</li><li>Baseline for adding auth, logging, and Docker later</li></ul>
+    </section>
+
+    <section class="mt-8">
+      <h2 class="text-xl font-bold">Tech stack</h2>
+      <ul class="list-disc pl-6 space-y-2 text-slate-700"><li>Model: scikit‑learn LogisticRegression on Iris</li><li>API: FastAPI with Pydantic request/response models, CORS, Swagger at /docs</li><li>Server: Uvicorn</li><li>Web UI: Vanilla HTML + Tailwind (CDN)</li></ul>
+    </section>
+  </main>
+
+  <footer id="contact" class="max-w-6xl mx-auto px-5 py-14 text-sm text-slate-500">
+    <p>© 2025 Ata Okilo. Built with Tailwind. Deployed anywhere (GitHub Pages/Netlify/Vercel).</p>
+  </footer>
+</body>
+</html>

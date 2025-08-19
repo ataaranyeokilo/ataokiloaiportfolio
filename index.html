@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Ata Okilo · AI Engineering Portfolio</title>
+<meta content="AI Engineering portfolio showcasing end-to-end ML apps and component-driven frontends." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+    :root{--bg:#0b0c10;--card:#0f1117;--muted:#94a3b8}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";}
+    .chip{font-size:.75rem;padding:.25rem .5rem;border-radius:.5rem;border:1px solid rgba(148,163,184,.25);background:linear-gradient(90deg,#eff6ff,#f5f3ff,#fdf2f8);color:#334155}
+    .shadow-soft{box-shadow:0 10px 25px rgba(0,0,0,.15)}
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+<header class="max-w-6xl mx-auto px-5 py-6 flex items-center justify-between">
+<a class="font-extrabold text-xl" href="/index.html">Ata Okilo<span class="ml-2 text-slate-500 font-normal hidden sm:inline">AI/ML engineer</span></a>
+<nav class="flex gap-6 text-sm">
+<a class="hover:underline" href="#work">Work</a>
+<a class="hover:underline" href="#skills">Skills</a>
+<a class="hover:underline" href="#about">About</a>
+<a class="hover:underline" href="#contact">Contact</a>
+</nav>
+</header>
+<main class="max-w-6xl mx-auto px-5">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8 mt-6">
+<div class="max-w-3xl">
+<p class="inline-flex items-center gap-2 text-xs text-blue-700 bg-blue-50 px-3 py-1 rounded-full">Open to roles • UK/Remote</p>
+<h1 class="mt-4 text-5xl md:text-6xl font-extrabold leading-tight">AI Engineer focused on <span class="text-blue-600">machine learning pipelines</span> and building small <span class="text-blue-600">LLMs</span>.</h1>
+<p class="mt-4 text-lg text-slate-600">I design and deploy ML systems end-to-end: data pipelines, training, and APIs. I also experiment with lightweight language models and applied AI solutions.</p>
+<div class="mt-6 flex flex-wrap gap-3">
+<a class="px-4 py-2.5 rounded-lg bg-blue-600 text-white font-medium shadow-soft" href="#work">See projects</a>
+<a class="px-4 py-2.5 rounded-lg border border-slate-300 font-medium" href="assets/Ata_Okilo_CV.pdf">Download CV</a>
+<a class="px-4 py-2.5 rounded-lg border border-slate-300 font-medium" href="https://github.com/ata-okilo">GitHub</a>
+</div>
+</div>
+<aside class="w-full md:w-[420px]" id="skills">
+<div class="grid grid-cols-2 gap-3"><div class="rounded-2xl border border-slate-200 p-4 bg-white"><div class="text-xs text-slate-500 mb-2">LLMs &amp; RAG</div><div class="font-semibold">OpenAI API, LangChain, FAISS</div></div><div class="rounded-2xl border border-slate-200 p-4 bg-white"><div class="text-xs text-slate-500 mb-2">Pipelines</div><div class="font-semibold">FastAPI, Docker, Prefect</div></div><div class="rounded-2xl border border-slate-200 p-4 bg-white"><div class="text-xs text-slate-500 mb-2">Modeling</div><div class="font-semibold">PyTorch, scikit‑learn, TFLite</div></div><div class="rounded-2xl border border-slate-200 p-4 bg-white"><div class="text-xs text-slate-500 mb-2">Data &amp; Storage</div><div class="font-semibold">Pandas, SQLite, Postgres</div></div></div>
+<p class="text-xs text-slate-500 mt-3">Focus: reliable pipelines, small LLMs, and practical deployments.</p>
+</aside>
+</div>
+<section class="mt-12" id="work">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-2xl font-bold">Projects</h2>
+<a class="text-sm text-blue-600 hover:underline" href="#contact">Available for interviews →</a>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">LLM + iOS Automation Habit Coach</h3>
+</div>
+<p class="mt-2 text-slate-600">Use an LLM (OpenAI / local model) to track daily habits via iOS Shortcuts. Provides habit streaks, summaries, and weekly insights.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">GPT-4 API</span><span class="chip">iOS Shortcuts</span><span class="chip">SQLite</span><span class="chip">FastAPI</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/habit-coach">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">Smart Meeting Summarizer with Action Items</h3>
+</div>
+<p class="mt-2 text-slate-600">Upload Zoom/Teams transcripts → AI generates summaries + to-do lists. Could integrate reminders or Trello.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">Whisper</span><span class="chip">LangChain</span><span class="chip">LLM</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/meeting-summarizer">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">Computer Vision — Injury Prevention for Athletes</h3>
+</div>
+<p class="mt-2 text-slate-600">Tracks squats/lunges and gives real-time form feedback. Inspired by football and gym use.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">OpenCV</span><span class="chip">Mediapipe</span><span class="chip">PyTorch</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/injury-prevention-cv">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">AI-Powered Video Clip Generator</h3>
+</div>
+<p class="mt-2 text-slate-600">Auto-detects highlights in long videos (lectures, football) and generates short clips.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">OpenCV</span><span class="chip">Whisper</span><span class="chip">OpenAI API</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/video-clip-generator">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">Time Series Forecasting — Church Donations &amp; Attendance Dashboard</h3>
+</div>
+<p class="mt-2 text-slate-600">Forecasts donations and attendance with anomaly detection. Deployed as an interactive dashboard.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">Prophet</span><span class="chip">ARIMA</span><span class="chip">Streamlit</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/church-forecasting">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">RL Project — Football Strategy Simulator</h3>
+</div>
+<p class="mt-2 text-slate-600">A 2D football sim where an RL agent learns passing vs shooting. Visualizes training progress.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">PyTorch RL</span><span class="chip">Gymnasium</span><span class="chip">Pygame</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/football-rl-sim">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">AI Chatbot Therapist</h3>
+</div>
+<p class="mt-2 text-slate-600">Retrieval-augmented chatbot for stress management &amp; wellbeing. Draws from psychology resources.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">GPT-4 API</span><span class="chip">FAISS</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/chatbot-therapist">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">Multimodal AI — Smart Recipe Generator</h3>
+</div>
+<p class="mt-2 text-slate-600">Upload fridge pictures → detect ingredients → generate recipes + shopping list.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">YOLO</span><span class="chip">Detectron2</span><span class="chip">LLM</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/recipe-generator">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">Edge AI — Personal Sleep Tracker with Wearable Data</h3>
+</div>
+<p class="mt-2 text-slate-600">Analyzes sensor data to predict sleep patterns and irregularities.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">TensorFlow Lite</span><span class="chip">Python</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/sleep-tracker">GitHub</a>
+</div>
+</article>
+<article class="rounded-2xl border border-slate-200 p-6 bg-white">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-semibold">AI-Powered Portfolio Site</h3>
+</div>
+<p class="mt-2 text-slate-600">Portfolio site with AI-driven interactive explainers for each project.</p>
+<div class="mt-4 flex flex-wrap gap-2"><span class="chip">OpenAI API</span><span class="chip">Next.js</span><span class="chip">LangChain</span></div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/ai-portfolio">GitHub</a>
+</div>
+</article>
+</div>
+
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="chip">FastAPI</span><span class="chip">Python</span><span class="chip">scikit-learn</span>
+</div>
+<div class="mt-5 flex flex-wrap gap-3">
+<a class="px-3 py-2 rounded-lg border border-slate-300" href="https://github.com/ata-okilo/iris-classifier-fastapi">GitHub</a>
+</div>
+<!-- Project 2 -->
+</section>
+<section class="mt-14" id="about">
+<h2 class="text-2xl font-bold mb-3">About</h2>
+<ul class="list-disc pl-6 text-slate-700 space-y-2"><li>I build end‑to‑end ML systems with clear interfaces between data, model, and API.</li><li>I prioritize small, testable components and shipping working software.</li><li>I favor simple, observable pipelines over complex MLOps for MVPs.</li></ul>
+</section>
+</main>
+<footer class="max-w-6xl mx-auto px-5 py-14 text-sm text-slate-500" id="contact">
+<p>© 2025 Ata Okilo. Built with Tailwind. Deployed anywhere (GitHub Pages/Netlify/Vercel).</p>
+</footer>
+</body>
+</html>
